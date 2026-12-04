@@ -1,0 +1,5 @@
+{
+  "name":"parloursaathi","private":true,"version":"1.0.0",
+  "scripts":{"dev":"npm run dev --workspace client","dev:server":"npm run dev --workspace server","build":"npm run build --workspace client","android:sync":"npm run build --workspace client && npx cap sync android","android:open":"npx cap open android"},
+  "workspaces":["client","server"],"devDependencies":{"@capacitor/cli":"^7.4.3"}
+}

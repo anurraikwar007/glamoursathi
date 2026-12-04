@@ -1,0 +1,293 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glamour Sathi — Onboarding &amp; KYC</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'rose-pink': '#E11D48',
+        'on-rose-pink': '#FFFFFF',
+        'rose-tint': '#FFF1F2',
+        'on-rose-tint': '#9F1239',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#7F1D1D',
+        'info-container': '#EFF6FF',
+        'on-info-container': '#1E40AF',
+        'note-yellow': '#FEF9C3',
+        'on-note-yellow': '#713F12',
+        'note-yellow-border': '#FDE047',
+        'light-primary': '#B80035',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E11D48',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#A83544',
+        'light-on-secondary': '#FFFFFF',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#1A1C1C',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F9FA',
+        'light-surface-container': '#F1F3F5',
+        'light-surface-container-highest': '#E5E7EB',
+        'light-on-surface': '#1A1C1C',
+        'light-on-surface-variant': '#525866',
+        'light-outline': '#868C98',
+        'light-outline-variant': '#E2E4E9',
+        'dark-primary': '#FFB3B6',
+        'dark-on-primary': '#68001A',
+        'dark-primary-container': '#E11D48',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB3B6',
+        'dark-on-secondary': '#67001A',
+        'dark-background': '#121414',
+        'dark-on-background': '#E2E2E2',
+        'dark-surface': '#121414',
+        'dark-surface-container-lowest': '#0C0F0F',
+        'dark-surface-container-low': '#1A1C1C',
+        'dark-surface-container': '#1E2020',
+        'dark-surface-container-highest': '#333535',
+        'dark-on-surface': '#E2E2E2',
+        'dark-on-surface-variant': '#C6C6C7',
+        'dark-outline': '#909191',
+        'dark-outline-variant': '#454747',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['17px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-light-surface flex flex-col relative" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Header & 3-Step Progress Bar -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../glamour-sathi-login/GlamourSathiLogin.html" aria-label="Back to Login" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        </a>
+        <div class="flex flex-col">
+          <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Partner KYC Setup</h1>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Glamour Sathi Verification</span>
+        </div>
+      </div>
+
+      <!-- 3-Step Progress Bar: 1. Basic Info -> 2. Documents -> 3. Services -->
+      <nav aria-label="Onboarding Steps" class="grid grid-cols-3 gap-gutter-xs">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="h-1.5 rounded-full bg-rose-pink"></div>
+          <span class="font-label text-label-sm text-rose-pink" data-design-text-token="label-sm">1. Basic Info</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="h-1.5 rounded-full bg-rose-pink"></div>
+          <span class="font-label text-label-sm text-rose-pink" data-design-text-token="label-sm">2. Documents</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="h-1.5 rounded-full bg-light-surface-container-highest"></div>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">3. Services</span>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Form Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-28 flex flex-col gap-gutter-lg">
+
+      <!-- Basic Info Inputs -->
+      <section aria-label="Basic Information" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="parlour-name" class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Parlour Name</label>
+          <input id="parlour-name" type="text" value="Glamour Unisex Salon" placeholder="Enter your salon or brand name" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-rose-pink focus:ring-rose-pink">
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="owner-name" class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Owner Name</label>
+          <input id="owner-name" type="text" value="Rakesh Verma" placeholder="Full name as on Aadhaar" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-rose-pink focus:ring-rose-pink">
+        </div>
+      </section>
+
+      <!-- Business Type Selector Cards -->
+      <section aria-label="Business Type" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Business Type</h2>
+        <div class="grid grid-cols-2 gap-gutter-sm items-stretch">
+          <button id="type-salon" type="button" onclick="selectBusinessType(&#39;salon&#39;)" aria-pressed="true" class="h-full rounded-md border-2 border-rose-pink bg-rose-tint p-gutter-md flex flex-col items-start gap-gutter-xs text-left transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-md text-rose-pink" aria-hidden="true">storefront</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Salon / Parlour</span>
+            <span class="font-body text-body-sm text-on-rose-tint" data-design-text-token="body-sm">Walk-ins &amp; At-Home</span>
+          </button>
+
+          <button id="type-freelance" type="button" onclick="selectBusinessType(&#39;freelance&#39;)" aria-pressed="false" class="h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col items-start gap-gutter-xs text-left transition-colors duration-state-change hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-headline-md text-light-on-surface-variant" aria-hidden="true">home_work</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Freelance At-Home Beautician</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Home visits only</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Document Upload Cards -->
+      <section aria-label="KYC Documents" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Upload KYC Documents</h2>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">3 Required</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <!-- Doc 1: Aadhaar Card / ID Proof -->
+          <button type="button" onclick="markDocUploaded(this)" class="w-full rounded-md border border-dashed border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center justify-between gap-gutter-sm text-left hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded-full bg-rose-tint text-rose-pink inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">photo_camera</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Aadhaar Card / ID Proof</span>
+                <span class="doc-status font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tap to capture front &amp; back</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">upload</span>
+          </button>
+
+          <!-- Doc 2: Parlour Shop Photo -->
+          <button type="button" onclick="markDocUploaded(this)" class="w-full rounded-md border border-dashed border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center justify-between gap-gutter-sm text-left hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded-full bg-rose-tint text-rose-pink inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">photo_camera</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Parlour Shop Photo</span>
+                <span class="doc-status font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Clear photo of signboard &amp; chairs</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">upload</span>
+          </button>
+
+          <!-- Doc 3: Bank Passbook / UPI QR -->
+          <button type="button" onclick="markDocUploaded(this)" class="w-full rounded-md border border-dashed border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center justify-between gap-gutter-sm text-left hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded-full bg-rose-tint text-rose-pink inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">photo_camera</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Bank Passbook / UPI QR</span>
+                <span class="doc-status font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">For instant daily payouts</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">upload</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Sticky Bottom Action Bar -->
+    <footer class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-light-surface border-t border-light-outline-variant px-page-margin py-gutter-md">
+      <button id="submit-kyc-btn" type="button" onclick="submitKyc()" class="w-full py-gutter-md px-gutter-lg rounded bg-rose-pink text-on-rose-pink font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm hover:bg-light-primary transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified_user</span>
+        <span id="submit-kyc-label" data-design-text-token="label-lg">Submit for Verification</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <script>
+    function selectBusinessType(type) {
+      const salon = document.getElementById('type-salon');
+      const freelance = document.getElementById('type-freelance');
+      if (type === 'salon') {
+        salon.classList.add('border-2', 'border-rose-pink', 'bg-rose-tint');
+        salon.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest');
+        salon.setAttribute('aria-pressed', 'true');
+        freelance.classList.remove('border-2', 'border-rose-pink', 'bg-rose-tint');
+        freelance.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest');
+        freelance.setAttribute('aria-pressed', 'false');
+      } else {
+        freelance.classList.add('border-2', 'border-rose-pink', 'bg-rose-tint');
+        freelance.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest');
+        freelance.setAttribute('aria-pressed', 'true');
+        salon.classList.remove('border-2', 'border-rose-pink', 'bg-rose-tint');
+        salon.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest');
+        salon.setAttribute('aria-pressed', 'false');
+      }
+    }
+
+    function markDocUploaded(btn) {
+      btn.classList.remove('border-dashed', 'border-light-outline-variant');
+      btn.classList.add('border-solid', 'border-success', 'bg-success-container');
+      const status = btn.querySelector('.doc-status');
+      status.textContent = 'Photo attached · Ready';
+      status.classList.remove('text-light-on-surface-variant');
+      status.classList.add('text-on-success-container');
+    }
+
+    function submitKyc() {
+      const btn = document.getElementById('submit-kyc-btn');
+      const label = document.getElementById('submit-kyc-label');
+      btn.classList.remove('bg-rose-pink', 'hover:bg-light-primary');
+      btn.classList.add('bg-success', 'text-on-success');
+      label.textContent = 'Submitted · Verification in 2 hrs';
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,2 @@
+import mongoose from 'mongoose';
+const schema=new mongoose.Schema({ownerId:{type:mongoose.Schema.Types.ObjectId,ref:'User',required:true,index:true},businessName:{type:String,required:true},businessType:{type:String,enum:['salon','freelancer'],default:'salon'},phone:String,address:String,city:String,profileImage:String,kycStatus:{type:String,enum:['not_started','pending','verified','rejected'],default:'not_started'}},{timestamps:true});export default mongoose.model('Parlour',schema);

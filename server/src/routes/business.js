@@ -1,0 +1,11 @@
+import{Router}from'express';import{Booking,Customer,Service}from'../models/index.js';
+const router=Router();
+router.get('/dashboard',async(req,res)=>{const today=new Date().toISOString().slice(0,10);const rows=await Booking.find({ownerId:req.userId,date:today});res.json({stats:{todayBookings:rows.length,todayRevenue:rows.filter(x=>x.status==='completed').reduce((a,x)=>a+x.amount,0),pendingPayments:rows.filter(x=>x.status!=='completed'&&x.status!=='cancelled').reduce((a,x)=>a+x.amount,0)}})});
+router.get('/bookings',async(req,res)=>{const bookings=await Booking.find({ownerId:req.userId}).sort({date:1,time:1}).limit(200);res.json({bookings})});
+router.post('/bookings',async(req,res)=>{const{customerName,customerPhone,serviceName,date,time,amount,status,notes}=req.body;if(!customerName||!date||!time)return res.status(400).json({message:'Customer, date and time are required'});const booking=await Booking.create({ownerId:req.userId,customerName,customerPhone,serviceName,date,time,amount:Number(amount)||0,status,notes});res.status(201).json({booking})});
+router.patch('/bookings/:id',async(req,res)=>{const booking=await Booking.findOneAndUpdate({_id:req.params.id,ownerId:req.userId},{$set:req.body},{new:true,runValidators:true});if(!booking)return res.status(404).json({message:'Booking not found'});res.json({booking})});
+router.get('/customers',async(req,res)=>res.json({customers:await Customer.find({ownerId:req.userId}).sort({name:1}).limit(500)}));
+router.post('/customers',async(req,res)=>{if(!req.body.name)return res.status(400).json({message:'Customer name is required'});const customer=await Customer.create({ownerId:req.userId,...req.body});res.status(201).json({customer})});
+router.get('/services',async(req,res)=>res.json({services:await Service.find({ownerId:req.userId,active:true}).sort({name:1})}));
+router.post('/services',async(req,res)=>{if(!req.body.name)return res.status(400).json({message:'Service name is required'});const service=await Service.create({ownerId:req.userId,...req.body,price:Number(req.body.price)||0,duration:Number(req.body.duration)||30});res.status(201).json({service})});
+export default router;

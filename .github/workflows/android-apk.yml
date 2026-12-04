@@ -1,0 +1,43 @@
+name: Build ParlourSaathi Android APK
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['client/**','capacitor.config.json','.github/workflows/android-apk.yml']
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: client/package-lock.json
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: android-actions/setup-android@v3
+      - name: Install client dependencies
+        working-directory: client
+        run: npm install
+      - name: Build web assets
+        working-directory: client
+        env:
+          VITE_API_URL: ${{ secrets.VITE_API_URL }}
+        run: npm run build
+      - name: Add Android platform
+        run: npx cap add android
+        working-directory: client
+      - name: Sync Capacitor
+        run: npx cap sync android
+        working-directory: client
+      - name: Build debug APK
+        working-directory: client/android
+        run: chmod +x gradlew && ./gradlew assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ParlourSaathi-APK
+          path: client/android/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 14

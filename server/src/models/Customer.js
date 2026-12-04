@@ -1,0 +1,1 @@
+import mongoose from 'mongoose';const schema=new mongoose.Schema({parlourId:{type:mongoose.Schema.Types.ObjectId,ref:'Parlour',required:true,index:true},name:{type:String,required:true},phone:String,email:String,notes:String},{timestamps:true});schema.index({parlourId:1,phone:1},{unique:true,sparse:true});export default mongoose.model('Customer',schema);
